@@ -4,7 +4,15 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 
 ## Getting Started
 
-First, run the development server:
+First, create your local environment file and fill in the values:
+
+```bash
+cp .env.example .env.local
+```
+
+Never commit credentials. `.env.local` is ignored by git; CI reads the `GOOGLE_*` values from GitHub Actions secrets, and the deployed site reads them from Vercel environment variables.
+
+Then run the development server:
 
 ```bash
 npm run dev
